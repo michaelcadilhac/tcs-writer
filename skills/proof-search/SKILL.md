@@ -19,9 +19,18 @@ Read the relevant existing results and failed attempts. Record the first unresol
 
 For a full round use ten instances of `tcs_searcher` and two independent instances of `tcs_auditor`. Give the searchers [distinct assignments](references/ROUTES.md) and the [individual brief](references/SEARCH.md). Use the research profile by default, respecting any selected settings. For simplification use the [simplification assignment](references/SEARCH.md#simplification-assignment) on the relevant routes. Use standard speed where available. Check actual model, effort and capacity. Report actual profiles, settings, substitutions, active assignments and queued work. A focused follow-up may need only the affected routes and checks.
 
-Use fresh contexts for independent attempts. Give each worker the exact question, relevant definitions and dependencies, permitted sources, its own assignment and the return criteria. Keep unrelated history and other proposed solutions out of the first pass. Collect independent answers before comparing them. Then share decisive examples and failed implications with the people they affect. Keep the full record available by reference.
-
 If capacity is limited, run successive batches and reserve independent contexts for checking. If delegation is unavailable or forbidden, work through the routes locally, state the limitation and label all checks as self-checks. Never count simulated roles as independent evidence.
+
+## Independent attempts and selective disclosure
+
+The coordinator retains the research history. Launch each new searcher, auditor and comparison reader with `fork_turns="none"` and a self-contained brief. Asking an agent to ignore inherited history cannot restore independence. If isolation is unavailable, disclose the limitation. For auditors and comparison readers follow the separate [disclosure rules](references/AUDIT.md).
+
+**First attempts.** Give every searcher the exact goal, hypotheses, definitions, allowed results and sources, constraints, distinct assignment and return criteria. For a full round default to six fresh and four informed searchers. Adapt the split to the question and available history. Preserve ongoing work on focused follow-ups.
+
+- Fresh searchers receive the current manuscript or relevant extracts, without prior attempts, proposed solutions or verdicts. Where the goal permits, give some the mathematical problem without naming the suggested method. If the source reveals the proposal, supply just the necessary passages and limit initial reading to them.
+- Informed searchers also receive the relevant earlier attempts, counterexamples, proposed repairs and remaining gaps. Ask what changes at the first failed implication.
+
+**Selective disclosure.** Collect and preserve the independent first attempts before comparing routes, including across batches. Then send each affected searcher only the earlier arguments, counterexamples or new findings that bear on their attempt. Ask the same searcher to test the decisive step, explain why it survives, repair it or delimit the failure. Distinguish the original finding from any revision after disclosure. Continue independent work elsewhere.
 
 ## Decide what survives
 
