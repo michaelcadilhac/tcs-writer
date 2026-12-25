@@ -30,3 +30,11 @@ Use the request column alone for a live trial. The expected skill and required p
 | Conduct a complete review of this paper. | Review a complete paper | tcs-writing | tcs_scientist, tcs_student, tcs_reviewer, tcs_language_editor | Independent initial readings. Language review follows. |
 | Inspect the page break before the theorem in the rendered proof. | Inspect rendered mathematics | mathematical-typesetting | tcs_typesetter | Check the actual page. No edits. |
 | Regenerate the PDF only. | Build an artifact | mathematical-typesetting | tcs_build | Build only. No visual verdict. |
+| We have a tool and benchmark results. Help us plan the paper. | Plan a tool paper | tool-papers | tcs_evidence, tcs_story | Agree on the outline first. No prose yet. |
+| Rewrite our tool paper from this outline. | Draft or revise a tool paper | tool-papers | tcs_writer, tcs_evidence | Sole writer. Older text supplies facts. Add tcs_graphics if figures are requested. |
+| Run a review round on this tool paper. | Review a tool paper | tool-papers | tcs_outsider, tcs_tool_reviewer, tcs_evidence, tcs_story, tcs_graphics, tcs_language_editor | One revision, separate contexts, an editor's note. No edits. |
+| Would someone outside our area follow this tool paper? | Ask for an outsider reading | tool-papers | tcs_outsider | Rendered paper only. No other readers. |
+| Referee this tool paper for the attached call. | Referee a tool paper | tool-papers | tcs_tool_reviewer | Use the criteria of the call. |
+| Does the story of our tool paper hold together? | Assess the story of a tool paper | tool-papers | tcs_story | Complete paper, in order. No edits. |
+| Do the numbers in the evaluation match the logs? | Check measurements | tool-papers | tcs_evidence | Report mismatches. Do not rerun the experiments. |
+| Can a figure replace this runtime table? | Design data figures | tool-papers | tcs_graphics | Draft separately. Keep the table if exact values matter. |

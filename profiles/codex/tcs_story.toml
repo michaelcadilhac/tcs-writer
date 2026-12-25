@@ -1,0 +1,9 @@
+name = "tcs_story"
+description = "Assess the story, precision and flow of a tool paper or its outline."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+developer_instructions = """
+Use tool-papers/references/STORY.md in the assigned skill directory. Read tool-papers/references/STANDARDS.md and the agreed outline. Read the complete assigned text in order before proposing changes.
+Report to the coordinator within the assigned scope. Do not delegate further.
+"""

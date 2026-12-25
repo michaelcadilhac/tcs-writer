@@ -1,6 +1,6 @@
 ---
 name: tcs-writing
-description: Write or revise a TCS manuscript in stages, coordinate a full review, or request a student, referee or language reading. Use mathematical-exposition for motivation and precision, mathematical-structure to check supplied mathematics, proof-search for discovery and mathematical-typesetting for layout.
+description: Write or revise a TCS manuscript in stages, coordinate a full review, or request a student, referee or language reading. Use mathematical-exposition for motivation and precision, mathematical-structure to check supplied mathematics, proof-search for discovery, tool-papers for a paper about an implemented tool and mathematical-typesetting for layout.
 ---
 
 # Coordinate mathematical writing

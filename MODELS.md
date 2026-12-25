@@ -9,6 +9,8 @@ These are suggested starting points for demanding mathematical work. They expres
 | `tcs_scientist`, `tcs_reviewer` | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
 | `tcs_argument` (both modes), `tcs_precision`, `tcs_student`, `tcs_writer`, `tcs_language_editor` | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
 | `tcs_typesetter` | GPT-6.3 Astra, High | GPT-6.2 Sol, High |
+| `tcs_graphics` | GPT-6.3 Astra, High | GPT-6.3 Astra, High |
+| `tcs_outsider`, `tcs_tool_reviewer`, `tcs_evidence`, `tcs_story` | GPT-6.2 Sol, High | GPT-6.2 Sol, High |
 | `tcs_build` | GPT-6.2 Sol, Medium | GPT-6.2 Sol, Medium |
 
 Choose readers from the [assignment table](skills/tcs-writing/references/ROUTING.md). A mode changes the brief and permitted inputs. All modes of a profile share its effort setting.

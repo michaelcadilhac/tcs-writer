@@ -84,7 +84,8 @@ class Routing(unittest.TestCase):
             "proof-search": ["mathematical-structure"],
             "mathematical-structure": ["proof-search", "mathematical-exposition"],
             "mathematical-exposition": ["mathematical-structure", "tcs-writing"],
-            "tcs-writing": ["mathematical-exposition", "mathematical-typesetting"],
+            "tcs-writing": ["mathematical-exposition", "mathematical-typesetting", "tool-papers"],
+            "tool-papers": ["tcs-writing", "mathematical-typesetting"],
             "mathematical-typesetting": ["tcs-writing"],
         }
         for skill, others in neighbors.items():

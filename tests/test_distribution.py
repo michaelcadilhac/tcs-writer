@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {"mathematical-structure", "mathematical-typesetting",
-         "mathematical-exposition", "proof-search", "tcs-writing"}
+         "mathematical-exposition", "proof-search", "tcs-writing", "tool-papers"}
 
 
 def links(path):
@@ -126,7 +126,7 @@ class Distribution(unittest.TestCase):
         skills = self.project / ".agents" / "skills"
         self.assertEqual(contents(skills), contents(ROOT / "skills"))
         files = list(agents.glob("*.toml"))
-        self.assertEqual(len(files), 11)
+        self.assertEqual(len(files), 16)
         for path in files:
             data = tomllib.loads(path.read_text())
             self.assertEqual(data["name"], path.stem)

@@ -12,13 +12,14 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 | [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct from statements, verify a claim or compare supplied arguments. |
 | [mathematical-exposition](skills/mathematical-exposition/SKILL.md) | Assess progression, motivation and precision in a written argument. |
 | [tcs-writing](skills/tcs-writing/SKILL.md) | Write in [stages](skills/tcs-writing/references/STAGES.md), coordinate manuscript review or request a specific student, referee or language reading. |
+| [tool-papers](skills/tool-papers/SKILL.md) | Plan, draft or review a paper about an implemented tool and its measurements, in [rounds](skills/tool-papers/references/ROUNDS.md) of independent readings. |
 | [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Build an artifact or inspect source and rendered pages together. |
 
 Use the [assignment table](skills/tcs-writing/references/ROUTING.md) for required profiles, optional checks and ambiguous requests. A question about a passage normally calls for an answer alone. A [comparison before adoption](skills/proof-search/references/AUDIT.md#compare-simplifications-before-adoption) separates proof validity, mathematical motivation and what the reader can reconstruct.
 
 ## Install
 
-For a manuscript that uses the full research profile, [pin a Git submodule](#pin-a-git-submodule). This keeps the five skills and eleven profiles on the same revision. For a single skill, a user-wide installation or the routine profile, use the [copy installer](#install-copies). Choose one method per project to avoid duplicate skills and role names.
+For a manuscript that uses the full research profile, [pin a Git submodule](#pin-a-git-submodule). This keeps the six skills and sixteen profiles on the same revision. For a single skill, a user-wide installation or the routine profile, use the [copy installer](#install-copies). Choose one method per project to avoid duplicate skills and role names.
 
 ### Pin a Git submodule
 
@@ -70,7 +71,7 @@ A new conversation or a fork of the current one on the same server picks up the 
 | Agent names, descriptions, file paths or membership of the collection | Fork or start a new conversation before delegating. |
 | Agent developer instructions | Fork as a precaution. Live reloading of those instructions was not tested. |
 
-To verify discovery, ask Codex to list the currently available skills and the roles, models and efforts exposed by `spawn_agent`, without launching any agents. Check all five skills and eleven research profiles. If an existing conversation must keep its original ID, restarting the host's Codex app server and resuming that conversation also refreshed the list in testing. Let other work finish first.
+To verify discovery, ask Codex to list the currently available skills and the roles, models and efforts exposed by `spawn_agent`, without launching any agents. Check all six skills and sixteen research profiles. If an existing conversation must keep its original ID, restarting the host's Codex app server and resuming that conversation also refreshed the list in testing. Let other work finish first.
 
 These observations come from Codex 0.177.3 with `multi_agent_v2` enabled. Reconnecting to a loaded thread, reloading skills and requesting a configuration reload left the old role list in place. The checks inspected the model-visible tool definitions. They did not exercise running agents.
 
@@ -82,7 +83,7 @@ Clone this repository beside your project. You can simply point an assistant to 
 # Preview a full installation in an existing manuscript directory.
 python3 install.py --project ../paper --profile research --dry-run
 
-# Install all five skills and optional research agents.
+# Install all six skills and optional research agents.
 python3 install.py --project ../paper --profile research
 
 # Install only one skill in another project.
@@ -92,7 +93,7 @@ python3 install.py --project ../other-paper mathematical-exposition
 python3 install.py --user
 ```
 
-The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies eleven role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
+The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies sixteen role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
 
 The installer refuses existing destinations. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The individual role briefs live inside their skills.
 
@@ -125,6 +126,8 @@ For an ordinary argument reading use `tcs_argument` in progression mode. A missi
 > Use $tcs-writing for a complete review of this paper with `tcs_scientist`, independent `tcs_student` and `tcs_reviewer`, followed by `tcs_language_editor`. Use the supplied project brief.
 
 > Use $tcs-writing for a language edit of Section 3. Flag stock phrasing and check vocabulary against the supplied samples. Report suggestions only.
+
+> Use $tool-papers to review this tool paper. Give `tcs_outsider` the PDF alone. Collect all reports, then write an editor's note of at most ten items. Do not edit.
 
 > Use $mathematical-typesetting to inspect the rendered pages around the changed theorem. Report layout problems only.
 

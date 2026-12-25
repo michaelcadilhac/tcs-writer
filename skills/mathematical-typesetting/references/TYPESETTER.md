@@ -85,6 +85,8 @@ applying the pass, following the project's version policy.
    measurements are useful aids, but neither substitutes for seeing the pages.
    Inspect dense or suspicious passages at a resolution that makes their text
    readable; contact sheets alone are insufficient for checking individual breaks.
+   For a long document `scripts/check_breaks.py` in this skill lists likely short
+   last lines and widows. Confirm each on the page and look for others.
 3. Record each concrete defect with page and section or source location, describe
    the visible problem, and state the local repair. Separate defects from optional
    preferences; do not manufacture edits where the layout is already good.

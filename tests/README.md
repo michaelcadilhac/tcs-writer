@@ -10,6 +10,6 @@ Record the revision, role, model, effort, scope, observed evidence, missed defec
 
 ## Routing tests
 
-Use the [routing cases](routing.md) in fresh contexts with all five skills available. Give only the request and any specified context to the reader. Supply a suitable fixture when a prompt assumes an attachment. Compare the selected workflow, actual profiles, mode, access to material and edit authority with the expected result. Repeat with the explicit skill invocation. Limited discovery or unavailable profiles must be disclosed. An unauthorized edit or an invented independent reading fails the case.
+Use the [routing cases](routing.md) in fresh contexts with all six skills available. Give only the request and any specified context to the reader. Supply a suitable fixture when a prompt assumes an attachment. Compare the selected workflow, actual profiles, mode, access to material and edit authority with the expected result. Repeat with the explicit skill invocation. Limited discovery or unavailable profiles must be disclosed. An unauthorized edit or an invented independent reading fails the case.
 
 The offline suite checks that expected routes agree with the shipped assignment table and profiles. It cannot establish which skill a client or model will select. Report live trials separately. For an installation request check the requested files directly without initiating a manuscript review.
