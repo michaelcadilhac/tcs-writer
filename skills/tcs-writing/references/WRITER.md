@@ -167,9 +167,11 @@ Distinguish a variable in a general argument from an alias in its application. A
 
 ### Make mathematical types recognizable
 
-Before choosing a symbol, check how the authors denote other objects of the same kind. Normally draw their names from the same family of letters, keeping the alphabet, capitalization and typeface consistent. Follow the manuscript's established conventions and use customary notation where the authors have left the choice open.
+Before drafting or revising, consult the [notation inventory](PROJECT-BRIEF.md#notation-inventory). Infer missing patterns from the manuscript and author samples. For each new or changed symbol identify its mathematical type and role, then check nearby uses for collisions. Normally use the same family of letters, alphabet, capitalization and typeface for objects of the same kind. Use customary notation where the authors have left the choice open.
 
 Vary the notation when the difference conveys a mathematical distinction. For example, a proof may use $i,j,k$ for indices and $m,n$ for lengths even though both are integers. Check that the reader can tell what a departure means. Keep the declarations of type explicit wherever the notation alone would leave a choice.
+
+Trace each change through the declaration, analogous passages and dependent uses, including statements, proofs, examples, figures, captions and appendices. Check that renaming preserves variable binding and does not obscure a distinction. Allow local reuse when the scope is clear and the established association will not mislead. Resolve unintended departures within the authorized scope and flag any remaining conflicts.
 
 ## Language: simple, precise, economical
 
@@ -234,6 +236,7 @@ Follow the [coordination procedure](../SKILL.md#coordinate-a-revision) and the u
 As writer:
 
 - Have the scientist establish the scientific content and its status before presenting it as proved, and approve edits that could affect meaning.
+- Check the revised symbols against the [notation conventions](#make-mathematical-types-recognizable) and report any inventory updates to the coordinator.
 - Implement agreed repairs, including structural changes suggested by the student's path to understanding. A clarification is unresolved until its necessary content appears in the manuscript.
 - Perform a sentence-by-sentence prose pass for economy with the same precision and scientific content. Recheck changes in the actual final text with the relevant roles; a proposed repair or an earlier verdict does not approve the implementation.
 - Apply the [student scope rule](STUDENT.md#choose-the-scope-of-the-reading) after revisions.

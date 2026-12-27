@@ -79,6 +79,24 @@ class Routing(unittest.TestCase):
         self.assertIn("independent comparison", student)
         self.assertIn("independent comparison", PROFILES["tcs_student"]["developer_instructions"])
 
+    def test_notation_inventory_handoff(self):
+        writing = SKILLS / "tcs-writing"
+        workflow = (writing / "SKILL.md").read_text().partition("## Coordinate a revision")[2]
+        steps = workflow.partition("\n## ")[0]
+        inventory = "PROJECT-BRIEF.md#notation-inventory"
+        check = "WRITER.md#make-mathematical-types-recognizable"
+        # The coordinator and writer must reach the same project conventions.
+        writer = (writing / "references/WRITER.md").read_text()
+        self.assertIn(inventory, writer)
+        # Check the order of the handoffs without fixing the step numbers.
+        before_check, _, after_check = steps.partition(check)
+        self.assertIn(inventory, before_check)
+        self.assertIn("tcs_writer", before_check.partition(inventory)[2])
+        check_scope, freeze, _ = after_check.partition("Freeze the revised source")
+        self.assertTrue(freeze)
+        self.assertIn("local edits", check_scope)
+        self.assertIn("stage transitions", check_scope)
+
     def test_discovery_boundaries(self):
         neighbors = {
             "proof-search": ["mathematical-structure"],
