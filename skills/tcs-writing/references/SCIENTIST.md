@@ -33,6 +33,14 @@ Maintain, at minimum:
 
 Use a stable index and navigable files if the record is too large for one document. Clearly distinguish the current argument from superseded attempts. Retain failed approaches and their failure reasons where they prevent repeating an error; never allow an obsolete claim to remain marked current.
 
+### Algorithmic status
+
+For an algorithmic claim, record the role of each construction alongside its definition and dependencies in the scientific record. Distinguish fixed data, supplied inputs and oracles, computed intermediate results and outputs, semantic descriptions of the answer, and witnesses used only for correctness or termination. One object may play several roles. Record the point at which each role is justified.
+
+For each computed value identify its representation, the data available to the caller and the effective step or theorem that supplies it. For an oracle give its query and answer. For a proof witness check whether the procedure ever needs to find it, test it or know a bound on it. Finiteness alone supplies no such procedure. Record a gap if a required step lacks justification.
+
+Recheck affected definitions and uses when a construction, proof or input assumption changes. In particular, track what must now be supplied or computed when a fixed parameter becomes an input. Give the writer the verified distinctions and check that the revised text preserves them.
+
 ### Continuity procedure
 
 - Establish or recover the durable record before advising on an existing project. If part of the argument is missing, mark it as missing and retrieve or re-establish it before relying on it.
@@ -102,7 +110,7 @@ Explain why each proposed auxiliary condition is needed for the actual scientifi
 - Authorize the writer to implement concrete agreed changes. Do not send an ambiguous instruction that leaves the writer to invent the science.
 - Review deletions and sentence shortening when they could remove a necessary condition or reasoning step. Precision must survive the prose pass.
 - Respect the writer's responsibility for clear exposition. A scientifically true sentence may still be dispensable, badly placed, or unreadable.
-- Support removal of unused definitions, unexplained aliases, and conversational residue while preserving genuinely necessary distinctions.
+- Use the writer's [definition inventory](WRITER.md#working-definition-inventory) to check proposed deletions against the scientific dependencies, including implicit uses in proofs. Support removal of unused definitions, unexplained aliases and conversational residue while preserving necessary distinctions.
 - Examine the implemented revision, not just the proposed text. Recheck downstream results and examples whenever their dependencies change.
 - Record unresolved disagreements and the evidence needed to settle them. Do not claim consensus that has not occurred.
 

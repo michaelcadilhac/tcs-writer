@@ -97,6 +97,27 @@ class Routing(unittest.TestCase):
         self.assertIn("local edits", check_scope)
         self.assertIn("stage transitions", check_scope)
 
+    def test_revision_records_reach_the_writer(self):
+        writing = SKILLS / "tcs-writing"
+        workflow = (writing / "SKILL.md").read_text().partition("## Coordinate a revision")[2]
+        prepare, check, _ = workflow.partition("Freeze the revised source")
+        self.assertTrue(check)
+        before_edit, _, before_freeze = prepare.partition("edit only the authorized source")
+        # Each record has a single owner. Both the coordinator and its users
+        # must link to the owner's instructions before the source is frozen.
+        for record, readers in (
+            ("PROJECT-BRIEF.md#terminology", ("WRITER.md", "LANGUAGE_EDITOR.md")),
+            ("WRITER.md#working-definition-inventory", ("PROJECT-BRIEF.md", "SCIENTIST.md")),
+            ("SCIENTIST.md#algorithmic-status", ("WRITER.md",)),
+        ):
+            with self.subTest(record=record):
+                self.assertIn(record, before_edit)
+                for reader in readers:
+                    self.assertIn(record, (writing / "references" / reader).read_text())
+        self.assertIn("terminology", before_freeze)
+        self.assertIn("definition", before_freeze)
+        self.assertIn("WRITER.md#algorithms-before-correctness-proofs", before_freeze)
+
     def test_discovery_boundaries(self):
         neighbors = {
             "proof-search": ["mathematical-structure"],

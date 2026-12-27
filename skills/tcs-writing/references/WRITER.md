@@ -41,6 +41,14 @@ Use the [specialized examples](EXAMPLES.md) when their mathematical setting aris
 - Reserve a technical word consistently. Avoid distracting ordinary idioms that suggest a different type. State exactly which equations or inequalities an assignment satisfies.
 - Economy of vocabulary is a virtue. A new name must be justified by its explanatory or organizational value.
 
+### Working definition inventory
+
+Maintain a compact index of manuscript-specific definitions in the writer's working notes. Reuse existing records and link to the scientist's justification where needed. For each concept track its type and purpose, where it is introduced, its first substantive use, and the later arguments that need it. Use stable locations such as section names or statement labels. Keep this index outside the manuscript. If writing project records is outside scope, keep the index in working memory and report changes at handoff.
+
+On adding, moving, renaming or removing a concept, trace its uses in both directions. Check that each use has its prerequisites at that point, including in a statement whose proof is deferred. After a proof changes, identify which definitions still do work. A restatement alone does not justify keeping one. Check indirect uses before removing a definition and consult the scientist about any change of meaning.
+
+Use the project's [terminology](PROJECT-BRIEF.md#terminology) for the same concept throughout. Check former names in headings, statements, proofs, figures, captions and appendices. Preserve differences that express distinct conditions. Report proposed changes to the coordinator, including any conflicts outside the authorized scope.
+
 ## Articulation: make the next step natural
 
 Every section, paragraph, construction, and substantial calculation must fit a line of thought the reader can follow at that point.
@@ -125,6 +133,8 @@ Where a later proof repeats the argument, check the hypotheses, witness choices 
 ### Algorithms before correctness proofs
 
 When an algorithm is a contribution, make the computation recoverable from its description and the preceding definitions. Put it where the reader knows the objects, before proving termination and correctness. Short direct prose can suffice. Use pseudocode when control flow, calls or shared outputs are hard to follow in prose.
+
+Use the scientist's [algorithmic status](SCIENTIST.md#algorithmic-status) at the first mention of each construction. Make clear what is given, what the procedure will compute, what defines the desired answer and what serves only in a proof. A formula or a choice of verb often suffices. When a semantic object later becomes computable, identify the result supplying the procedure and the representation it returns.
 
 - Distinguish fixed choices and supplied procedures from represented inputs and computed outputs. State what an oracle answers and the order of its arguments. Keep choices used only in existence proofs out of the instructions.
 - For recursion, show how each call changes its arguments, what it returns and which part each caller uses. When grouping equal outputs, keep every witness a later operation needs. Make the stopping cases clear, including the result of an empty iteration where relevant.
@@ -236,7 +246,7 @@ Follow the [coordination procedure](../SKILL.md#coordinate-a-revision) and the u
 As writer:
 
 - Have the scientist establish the scientific content and its status before presenting it as proved, and approve edits that could affect meaning.
-- Check the revised symbols against the [notation conventions](#make-mathematical-types-recognizable) and report any inventory updates to the coordinator.
+- Check the revised symbols against the [notation conventions](#make-mathematical-types-recognizable). Update the [working definition inventory](#working-definition-inventory), check terminology and report changes to the coordinator. For [algorithms](#algorithms-before-correctness-proofs), trace each instruction to data available at that step.
 - Implement agreed repairs, including structural changes suggested by the student's path to understanding. A clarification is unresolved until its necessary content appears in the manuscript.
 - Perform a sentence-by-sentence prose pass for economy with the same precision and scientific content. Recheck changes in the actual final text with the relevant roles; a proposed repair or an earlier verdict does not approve the implementation.
 - Apply the [student scope rule](STUDENT.md#choose-the-scope-of-the-reading) after revisions.
