@@ -30,4 +30,4 @@ Update the inventory when a new recurring role or convention appears. Keep one-o
 
 In the same inventory record recurring terms whose choice matters. For each concept give the preferred expression, the distinction it carries, superseded synonyms in that sense, and the source of the choice. Record any exceptions. Apply the same rules for evidence and updates as for symbols.
 
-When the author changes a term, retain the previous wording as a search aid. Check each occurrence against its meaning. A word superseded for one operation may remain the right name for another.
+When terminology changes, check every occurrence of the concept throughout the manuscript, including paraphrases and superseded synonyms. Keep former names as search aids. Check each occurrence against its meaning. A word superseded for one operation may remain the right name for another.

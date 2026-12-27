@@ -118,6 +118,32 @@ class Routing(unittest.TestCase):
         self.assertIn("definition", before_freeze)
         self.assertIn("WRITER.md#algorithms-before-correctness-proofs", before_freeze)
 
+    def test_local_edits_trigger_all_applicable_consistency_checks(self):
+        writing = SKILLS / "tcs-writing"
+        workflow = (writing / "SKILL.md").read_text().partition("## Coordinate a revision")[2]
+        # A reference supplied for initial drafting alone cannot trigger a
+        # recheck of unchanged passages after the writer edits the source.
+        checks = workflow.partition("edit only the authorized source")[2].partition(
+            "Freeze the revised source")[0]
+        for brief, heading, coverage in (
+            ("WRITER.md", "Make mathematical types recognizable", "type or role"),
+            ("PROJECT-BRIEF.md", "Terminology", "superseded synonyms"),
+            ("WRITER.md", "Working definition inventory", "direct and indirect uses"),
+            ("SCIENTIST.md", "Algorithmic status", "indirect callers"),
+        ):
+            with self.subTest(rule=heading):
+                anchor = heading.lower().replace(" ", "-")
+                self.assertIn(f"](references/{brief}#{anchor})", checks)
+                text = (writing / "references" / brief).read_text()
+                section = text.partition(f"### {heading}\n")[2].partition("\n#")[0]
+                self.assertIn("throughout the manuscript", section)
+                self.assertIn(coverage, section)
+        local, transition, full = checks.partition("stage transitions")
+        self.assertTrue(transition)
+        self.assertIn("local edits", local)
+        self.assertIn("unchanged passages", local)
+        self.assertIn("all four", full)
+
     def test_discovery_boundaries(self):
         neighbors = {
             "proof-search": ["mathematical-structure"],

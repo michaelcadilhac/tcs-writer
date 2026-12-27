@@ -39,7 +39,7 @@ For an algorithmic claim, record the role of each construction alongside its def
 
 For each computed value identify its representation, the data available to the caller and the effective step or theorem that supplies it. For an oracle give its query and answer. For a proof witness check whether the procedure ever needs to find it, test it or know a bound on it. Finiteness alone supplies no such procedure. Record a gap if a required step lacks justification.
 
-Recheck affected definitions and uses when a construction, proof or input assumption changes. In particular, track what must now be supplied or computed when a fixed parameter becomes an input. Give the writer the verified distinctions and check that the revised text preserves them.
+When a construction, proof or input assumption changes, reassess the construction's algorithmic status. Trace any change in status throughout the manuscript. Check every claim about the construction, what makes it available and which computations depend on it, including indirect callers, correctness and termination arguments, and claims of uniformity. In particular, track what must now be supplied or computed when a fixed parameter becomes an input. Give the writer the verified distinctions and check that the revised text preserves them.
 
 ### Continuity procedure
 

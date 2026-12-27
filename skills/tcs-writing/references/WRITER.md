@@ -45,7 +45,7 @@ Use the [specialized examples](EXAMPLES.md) when their mathematical setting aris
 
 Maintain a compact index of manuscript-specific definitions in the writer's working notes. Reuse existing records and link to the scientist's justification where needed. For each concept track its type and purpose, where it is introduced, its first substantive use, and the later arguments that need it. Use stable locations such as section names or statement labels. Keep this index outside the manuscript. If writing project records is outside scope, keep the index in working memory and report changes at handoff.
 
-On adding, moving, renaming or removing a concept, trace its uses in both directions. Check that each use has its prerequisites at that point, including in a statement whose proof is deferred. After a proof changes, identify which definitions still do work. A restatement alone does not justify keeping one. Check indirect uses before removing a definition and consult the scientist about any change of meaning.
+When adding, revising, renaming, moving or removing a definition, trace its prerequisites and all direct and indirect uses throughout the manuscript. Follow dependent definitions into statements and proofs even where the original term never occurs. Check that each prerequisite is available when needed, including in a statement whose proof is deferred. Consult the scientist about changes of meaning. After a proof changes, identify which definitions still do work. A restatement alone does not justify keeping one.
 
 Use the project's [terminology](PROJECT-BRIEF.md#terminology) for the same concept throughout. Check former names in headings, statements, proofs, figures, captions and appendices. Preserve differences that express distinct conditions. Report proposed changes to the coordinator, including any conflicts outside the authorized scope.
 
@@ -181,7 +181,7 @@ Before drafting or revising, consult the [notation inventory](PROJECT-BRIEF.md#n
 
 Vary the notation when the difference conveys a mathematical distinction. For example, a proof may use $i,j,k$ for indices and $m,n$ for lengths even though both are integers. Check that the reader can tell what a departure means. Keep the declarations of type explicit wherever the notation alone would leave a choice.
 
-Trace each change through the declaration, analogous passages and dependent uses, including statements, proofs, examples, figures, captions and appendices. Check that renaming preserves variable binding and does not obscure a distinction. Allow local reuse when the scope is clear and the established association will not mislead. Resolve unintended departures within the authorized scope and flag any remaining conflicts.
+When notation changes, check every occurrence of the affected mathematical type or role throughout the manuscript, including independent arguments using different symbols. Trace declarations and uses through statements, proofs, examples, figures, captions and appendices. Check that renaming preserves variable binding and does not obscure a distinction. Allow local reuse when the scope is clear and the established association will not mislead. Resolve unintended departures within the authorized scope and flag any remaining conflicts.
 
 ## Language: simple, precise, economical
 
