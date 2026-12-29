@@ -10,7 +10,7 @@ If the argument is supplied in working notes, begin here.
 
 ## 1. Expose the logical structure
 
-> Use $tcs-writing and $mathematical-structure. Preserve note.tex and write structured.tex for a specialist new to this proof. Keep the order unless a dependency requires a move. Identify the independent statements, proof boundaries and remarks. Record gaps. Defer the introduction and background. Give `tcs_argument` in architecture mode only the statements, headings, definitions, dependencies and central ideas before comparing against the proof.
+> Use $tcs-writing and $mathematical-structure. Preserve note.tex and write structured.tex for a specialist new to this proof. Keep the order unless a dependency requires a move. Identify the independent statements, proof boundaries and remarks. Record gaps. Defer the introduction and background. Collect the reconstruction from `tcs_argument` in architecture mode before sharing the proofs. Have the same reader assess the roles of paragraphs and environments in structured.tex.
 
 A useful report might say that the existence argument needs no change, but the algorithm relies on a stopping test mentioned only in a remark. Promote that argument to a lemma and record any missing implication.
 

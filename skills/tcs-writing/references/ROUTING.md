@@ -12,7 +12,8 @@ The profiles in the third column are required for the stated assignment when del
 | Discover a proof or counterexample | `proof-search` | `tcs_searcher`, `tcs_auditor` | Full round by default. Resume unfinished routes on follow-up. |
 | Find a simpler proof | `proof-search` | `tcs_searcher`, `tcs_auditor` | For each serious candidate add `tcs_argument` in progression mode and `tcs_student` before recommending adoption. |
 | Compare supplied proofs | `mathematical-structure` | `tcs_auditor`, `tcs_argument`, `tcs_student` | Check the mathematics, progression and reconstruction separately. |
-| Reconstruct from statements | `mathematical-structure` | `tcs_argument` | Architecture mode. Obtain the reconstruction before disclosing proofs. |
+| Reconstruct from statements | `mathematical-structure` | `tcs_argument` | Architecture mode. For a statements-only request stop after the first account. Withhold proofs. |
+| Review mathematical structure | `mathematical-structure` | `tcs_argument` | Architecture mode. Collect the reconstruction before disclosing proofs. Then have the same reader assess every paragraph and formal environment in scope. |
 | Verify a supplied lemma | `mathematical-structure` | `tcs_auditor` | Give the statement and dependencies first. |
 | Assess motivation and order | `mathematical-exposition` | `tcs_argument` | Progression mode. Read in order, including the proof. |
 | Check precision or redundant concepts | `mathematical-exposition` | `tcs_precision` | Check meanings, witnesses and uses in the existing text. |
@@ -20,7 +21,7 @@ The profiles in the third column are required for the stated assignment when del
 | Ask for a student reading | `tcs-writing` | `tcs_student` | Specify developmental reading, independent comparison or independent manuscript reading. |
 | Review language and authorial idiom | `tcs-writing` | `tcs_language_editor` | Use agreed samples. Give recommendations only. |
 | Write an expert note | `tcs-writing` | `tcs_scientist`, `tcs_writer` | Apply the [expert note criteria](STAGES.md#expert-note). For a review of the argument and readability use `tcs_argument` in progression mode and `tcs_student` with the agreed specialist background. Respect narrower review requests. |
-| Structure a note | `tcs-writing` | `tcs_scientist`, `tcs_argument`, `tcs_writer`, `tcs_auditor` | Architecture mode, then verify the structured proof. Stop at the agreed stage. |
+| Structure a note | `tcs-writing` | `tcs_scientist`, `tcs_argument`, `tcs_writer`, `tcs_auditor` | Both passes of architecture mode on the structured draft, then verify the proof. Stop at the agreed stage. |
 | Expand a verified proof | `tcs-writing` | `tcs_scientist`, `tcs_writer`, `tcs_student` | Developmental reading during expansion. For final full-paper acceptance also run the complete paper review. |
 | Integrate an approved argument | `tcs-writing` | `tcs_scientist`, `tcs_writer` | Recheck affected passages with relevant readers. Audit new pivotal claims with `tcs_auditor`. |
 | Referee a fixed manuscript | `tcs-writing` | `tcs_reviewer` | Independent assessment of the fixed text and any appendices. |
@@ -31,7 +32,7 @@ The profiles in the third column are required for the stated assignment when del
 ## Resolve overlaps
 
 - **Can we dispense with this definition?** A name that duplicates a formula calls for precision review. A proposed replacement with a proof calls for comparison. Finding a way to remove a mathematical dependency calls for search.
-- **Is the structure clear?** Use architecture for what follows from statements alone, progression for why the written argument takes this route, and a student for what the intended reader understands on first encounter.
+- **Is the structure clear?** Use architecture to reconstruct dependencies and check how the text divides the work among paragraphs and formal environments. Use progression for why the written argument takes this route, and a student for what the intended reader understands on first encounter.
 - **Use our usual framework.** Recover the task and active scope from the request and prior work. Resume the same open question unless directed otherwise. A standalone question about a symbol triggers no search.
 - For an authorized manuscript edit assign one `tcs_writer`. A local wording correction need only involve the affected reader. A build or layout request has its own scope.
 

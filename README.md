@@ -9,7 +9,7 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 | Skill | Use |
 | --- | --- |
 | [proof-search](skills/proof-search/SKILL.md) | Find a new argument, construction or counterexample. |
-| [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct from statements, verify a claim or compare supplied arguments. |
+| [mathematical-structure](skills/mathematical-structure/SKILL.md) | Review dependencies and the roles of paragraphs and environments, verify a claim or compare supplied arguments. |
 | [mathematical-exposition](skills/mathematical-exposition/SKILL.md) | Assess progression, motivation and precision in a written argument. |
 | [tcs-writing](skills/tcs-writing/SKILL.md) | Write in [stages](skills/tcs-writing/references/STAGES.md), coordinate manuscript review or request a specific student, referee or language reading. |
 | [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Build an artifact or inspect source and rendered pages together. |
@@ -102,7 +102,7 @@ The exposition skill is now `mathematical-exposition`. Update existing prompts a
 
 | Old profile | Current assignment |
 | --- | --- |
-| `tcs_architect` | `tcs_argument` in architecture mode, with statements only |
+| `tcs_architect` | `tcs_argument` in [architecture mode](skills/mathematical-structure/references/ARCHITECT.md), starting with statements alone |
 | `tcs_simplifier` | `tcs_searcher` with the simplification assignment |
 | `tcs_copy_editor` | `tcs_typesetter` for rendered mathematics |
 
@@ -116,7 +116,7 @@ For an ordinary argument reading use `tcs_argument` in progression mode. A missi
 
 > Use $proof-search for a full round. Find a direct termination argument or a counterexample to the proposed bound. Keep the hypotheses fixed, have the pivotal claims independently checked and leave the manuscript unchanged.
 
-> Use $mathematical-structure to reconstruct the argument from the statements, then compare with the proofs. Report only.
+> Use $mathematical-structure to assess the structure. Collect the reconstruction before sharing proofs, then have the same reader review the paragraphs and environments in the full text. Report only.
 
 > Use $tcs-writing to turn note.tex into structured.tex. Stop at the structured note. Preserve the order and flag missing arguments. Leave note.tex intact.
 

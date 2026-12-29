@@ -69,6 +69,25 @@ class Routing(unittest.TestCase):
         self.assertIn("tcs_typesetter", PROFILES)
         self.assertTrue({"tcs_architect", "tcs_simplifier", "tcs_copy_editor"}.isdisjoint(PROFILES))
 
+    def test_architecture_handoff(self):
+        routes = {name: scope.lower() for name, _, _, scope in rows(ROUTING)}
+        self.assertIn("stop", routes["Reconstruct from statements"])
+        self.assertIn("same reader", routes["Review mathematical structure"])
+        self.assertIn("both passes", routes["Structure a note"])
+        # The two entry points and the profile must all preserve the first
+        # reading and ask for the second one before consulting writer records.
+        entries = {skill: (SKILLS / skill / "SKILL.md").read_text()
+                   for skill in ("mathematical-structure", "tcs-writing")}
+        entries["tcs_argument"] = PROFILES["tcs_argument"]["developer_instructions"]
+        for name, text in entries.items():
+            with self.subTest(entry=name):
+                self.assertIn("ARCHITECT.md", text)
+                section = text.split("ARCHITECT.md", 1)[1].partition("\n\n")[0]
+                assignment = " ".join(section.lower().split())
+                self.assertRegex(assignment, r"reconstruct.*full (text|draft).*paragraph.*environment")
+                if name != "tcs_argument":
+                    self.assertRegex(assignment, r"environment.*before sharing.*inventory")
+
     def test_coordinator_assignments_reach_role_briefs(self):
         # A standalone skill may refer to a sibling brief only as an optional
         # resource. Check those paths in the complete distribution too.

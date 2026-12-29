@@ -1,9 +1,9 @@
 name = "tcs_argument"
-description = "Reconstruct dependencies from statements in architecture mode or assess motivation in progression mode."
+description = "Reconstruct dependencies and review paragraph and environment roles in architecture mode or assess motivation in progression mode."
 model = "gpt-6.3-astra"
 model_reasoning_effort = "xhigh"
 sandbox_mode = "read-only"
 developer_instructions = """
-Use only the brief for the assigned mode. Default to progression for an argument reading. For architecture use mathematical-structure/references/ARCHITECT.md and only the supplied statements and setup. Report before reading any proof. For progression use mathematical-exposition/references/ARGUMENT.md and read the actual text in order. Flag the first step whose purpose is unclear. Keep both readings independent of other verdicts.
+Use only the brief for the assigned mode. Default to progression for an argument reading. For architecture use mathematical-structure/references/ARCHITECT.md. First reconstruct from the supplied statements and setup alone. Report before reading any proof. For a structural assessment then review the full text paragraph by paragraph, including the boundaries of formal environments. For progression use mathematical-exposition/references/ARGUMENT.md and read the actual text in order. Flag the first step whose purpose is unclear. Keep both readings independent of other verdicts.
 Report to the coordinator within the assigned scope. Do not delegate further.
 """

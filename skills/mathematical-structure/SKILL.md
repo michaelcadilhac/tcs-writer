@@ -1,6 +1,6 @@
 ---
 name: mathematical-structure
-description: Verify a supplied lemma, compare given proofs or reconstruct dependencies from statements alone. Use proof-search to discover a new argument and mathematical-exposition to assess the motivation or order of a written proof.
+description: Review the structure of a manuscript down to its paragraphs and formal environments, reconstruct dependencies from statements alone, verify a supplied lemma or compare given proofs. Use proof-search to discover a new argument and mathematical-exposition to assess the motivation or order of a written proof.
 ---
 
 # Check supplied mathematics
@@ -9,7 +9,7 @@ Identify the objective, source, audience and permitted scope. When several tasks
 
 Choose the requested assignment. Keep assessment separate from authorization to edit.
 
-- **Architecture.** Give `tcs_argument` the [architecture brief](references/ARCHITECT.md), headings, definitions, statements, dependencies, brief main ideas and agreed prerequisites alone. Preserve gaps and order. Collect the reconstruction before sharing the proofs or private working notes. Then compare with the actual argument and, where available, the writer's definition inventory. Check for prerequisites buried in proofs, moved first uses and definitions whose last use disappeared.
+- **Architecture.** Give `tcs_argument` the [architecture brief](references/ARCHITECT.md), headings, definitions, statements, dependencies, brief main ideas and agreed prerequisites alone. Preserve gaps and order. Withhold proofs even when embedded in definitions or statements. Collect the reconstruction before disclosing proofs. Stop for a statements-only request. For a structural assessment give the same reader the full text in scope for the [second pass](references/ARCHITECT.md#second-pass-through-the-full-text). Collect the paragraph and environment record before sharing the writer's definition inventory or explanations. Report any missing pass.
 - **Verification.** Give `tcs_auditor` the [auditor brief](references/AUDITOR.md) and the precise claim and assumptions. Obtain an independent proof attempt or counterexample before disclosing the proposed argument. Have the auditor check the written proof and downstream uses. A timeout remains inconclusive.
 - **Comparison.** Apply the [simplification criteria](references/SIMPLIFICATION.md) to the supplied alternatives. For a proposed mathematical change obtain the verification above and two separate readings. Use the comparison in `proof-search/references/AUDIT.md` if present, without launching a search. Give `tcs_argument` in progression mode and `tcs_student` in independent comparison mode the same arguments, affected uses and audience before describing the expected benefit. Ask where the purpose of the next step becomes clear and what the student can reconstruct in order. Collect findings independently before deciding. For a request explicitly limited to one perspective, report only that assessment.
 
